@@ -1,0 +1,6 @@
+{
+  "name": "MOVLO: Logic Puzzle",
+  "description": "A logic puzzle game where you untangle winding arrows with bends, U-turns, and S-curves to clear intricate Bhulbhulaiya labyrinth mazes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
